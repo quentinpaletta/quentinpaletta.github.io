@@ -7,116 +7,181 @@
 
     <meta name="author" content="Quentin Paletta">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Quentin Paletta — Co-founder & CIO at Wematics, building AI-driven sky cameras for solar forecasting. Formerly ESA Philab / IEA / University of Cambridge.">
 
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="modern.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌤️</text></svg>">
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Quentin Paletta
-                </p>
-                <p>
-                  I am Co-founder and Chief Information Officer at <a href="https://wematics.com/">Wematics</a>, developing AI-based solar forecasting solutions (see below). 📈
-                </p>
-                <p>
-                  Previously, I was a Research Fellow and Technical Officer at the <a href="https://philab.esa.int/">Philab</a> of the <a href="https://www.esa.int/About_Us/ESRIN">European Space Research Institute</a> in <a href="https://en.wikipedia.org/wiki/Frascati">Frascati</a> in collaboration with the <a href="https://climate.esa.int/en/esa-climate/esa-climate-office/">Climate Office</a> of the <a href="https://www.esa.int/">European Space Agency (ESA)</a> in <a href="https://en.wikipedia.org/wiki/Harwell,_Oxfordshire">Harwell</a>, working on Earth observation and machine learning for climate and energy, including a secondment at the <a href="https://www.iea.org/">International Energy Agency</a> (IEA) exploring the potential of Earth observation for the energy sector. 🌍 🛰️
-                </p>
-                <p>
-                  Before that, at the <a href="https://www.cam.ac.uk/">University of Cambridge</a>, I developed deep learning algorithms for advancing solar nowcasting based on cloud cover observations from sky cameras and weather satellites. 🌤️
-                </p>
-                <p>
-                  Also working on solar energy meteorology? Don't hesitate to contact me to join our community on Slack! (130+ researchers and engineers from around the world).
-                </p>
-                <p style="text-align:center">
-                  <a href="https://scholar.google.co.uk/citations?user=QlnhDvEAAAAJ&hl=fr&oi=ao">Google Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://www.researchgate.net/profile/Quentin-Paletta">Research Gate</a> &nbsp;/&nbsp;
-                  <a href="https://twitter.com/quentinpaletta">Twitter</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/quentinpaletta">Github</a>
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:quentin.paletta@wematics.com">Email</a> &nbsp;/&nbsp;
-                  <a href="data/QuentinPaletta-CV.pdf">CV</a> &nbsp;/&nbsp;
-                  <a href="https://www.linkedin.com/in/quentin-paletta-3855b412b">LinkedIn</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:40%;max-width:40%">
-                <a href="images/submission.jpeg"><img style="width:100%;max-width:100%" alt="profile photo" src="images/submission.jpeg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <h2>Entrepreneurship</h2>
-              <p>
-                As Co-founder and Chief Information Officer at <a href="https://wematics.com/">Wematics</a>, I am committed to advancing the use of sky cameras for solar applications by developing an AI-driven next-generation sky camera. This technology offers real-time cloud tracking and solar irradiance forecasting, empowering grid operators and energy providers to optimize renewable energy integration and reduce costs. <a href="mailto:quentin.paletta@wematics.com">Email</a> me if you are interested in a demo or partnership!
+    <header class="site-nav">
+      <div class="container">
+        <a href="#" class="brand">quentin<span class="dot">@</span>paletta</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#wematics">Wematics</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ============================ Hero ============================ -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow">Solar forecasting · Earth observation · Machine learning</p>
+            <h1>Quentin Paletta</h1>
+            <p class="hero-role">Co-founder &amp; Chief Information Officer at <a href="https://wematics.com/">Wematics</a> — building AI-driven sky cameras for real-time solar forecasting. 📈</p>
+            <p class="hero-desc">Previously a Research Fellow &amp; Technical Officer at ESA's Philab, with a secondment at the International Energy Agency, following a PhD at the University of Cambridge on deep learning for solar nowcasting.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="mailto:quentin.paletta@wematics.com">Get in touch</a>
+              <a class="btn btn-ghost" href="data/QuentinPaletta-CV.pdf">Download CV</a>
+            </div>
+            <div class="social-row">
+              <a href="https://scholar.google.co.uk/citations?user=QlnhDvEAAAAJ&hl=fr&oi=ao">Google Scholar</a>
+              <a href="https://www.researchgate.net/profile/Quentin-Paletta">ResearchGate</a>
+              <a href="https://twitter.com/quentinpaletta">Twitter</a>
+              <a href="https://github.com/quentinpaletta">GitHub</a>
+              <a href="https://www.linkedin.com/in/quentin-paletta-3855b412b">LinkedIn</a>
+            </div>
+          </div>
+          <div class="hero-photo-wrap">
+            <img class="hero-photo" src="images/QuentinPaletta.jpg" alt="Portrait of Quentin Paletta">
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ About ============================ -->
+      <section id="about" class="section reveal">
+        <div class="container">
+          <p class="eyebrow">About</p>
+          <h2>From cloud physics to grid-scale forecasting</h2>
+          <p class="section-lead" style="margin-top:18px;">
+            I'm interested in computer vision, machine learning, Earth observation and energy — and in turning that research into tools people actually use to run the grid.
+          </p>
+          <p class="section-lead" style="margin-top:16px;">
+            At <a href="https://wematics.com/">Wematics</a>, the company I co-founded, we build a next-generation AI-driven sky camera that offers real-time cloud tracking and solar irradiance forecasting, helping grid operators and energy providers integrate more renewables and reduce costs.
+          </p>
+          <p class="section-lead" style="margin-top:16px;">
+            Before that, I was a Research Fellow and Technical Officer at the <a href="https://philab.esa.int/">Philab</a> of the <a href="https://www.esa.int/About_Us/ESRIN">European Space Research Institute</a> in Frascati, in collaboration with the <a href="https://climate.esa.int/en/esa-climate/esa-climate-office/">Climate Office</a> of the <a href="https://www.esa.int/">European Space Agency</a> in Harwell — working on Earth observation and machine learning for climate and energy, including a secondment at the <a href="https://www.iea.org/">International Energy Agency</a> exploring the potential of Earth observation for the energy sector. And before that, at the <a href="https://www.cam.ac.uk/">University of Cambridge</a>, I developed the deep learning algorithms for solar nowcasting that Wematics is now built on.
+          </p>
+          <p class="section-lead" style="margin-top:16px;">
+            Also working on solar energy meteorology? I run a Slack community of 130+ researchers and engineers from around the world — don't hesitate to reach out to join.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================== Experience ========================== -->
+      <section id="experience" class="section reveal">
+        <div class="container">
+          <p class="eyebrow">Experience</p>
+          <h2>Timeline</h2>
+
+          <ol class="timeline">
+            <li class="timeline-item current">
+              <div class="timeline-header">
+                <span class="timeline-role">Co-founder &amp; Chief Information Officer</span>
+                <span class="timeline-tag">Current</span>
+              </div>
+              <span class="timeline-org"><a href="https://wematics.com/">Wematics</a></span>
+              <p class="timeline-desc">Developing an AI-driven next-generation sky camera offering real-time cloud tracking and solar irradiance forecasting — empowering grid operators and energy providers to optimise renewable energy integration and reduce costs.</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-header">
+                <span class="timeline-role">Research Fellow &amp; Technical Officer</span>
+              </div>
+              <span class="timeline-org"><a href="https://philab.esa.int/">Philab, European Space Research Institute (ESA)</a> · Frascati</span>
+              <p class="timeline-desc">Earth observation and machine learning for climate and energy, in collaboration with the ESA Climate Office in Harwell — including a secondment at the <a href="https://www.iea.org/">International Energy Agency</a> exploring the potential of Earth observation for the energy sector.</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-header">
+                <span class="timeline-role">PhD, Engineering Department</span>
+              </div>
+              <span class="timeline-org"><a href="https://www.cam.ac.uk/">University of Cambridge</a></span>
+              <p class="timeline-desc">Developed deep learning algorithms for advancing solar nowcasting based on cloud cover observations from sky cameras and weather satellites. Thesis: <a href="https://doi.org/10.17863/CAM.111000">Vision-Based Solar Forecasting with Deep Learning</a>.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================ Wematics ============================ -->
+      <section id="wematics" class="section wematics-section reveal">
+        <div class="container">
+          <p class="eyebrow">Current venture</p>
+          <h2>Wematics — AI-driven sky cameras for solar forecasting</h2>
+
+          <div class="spotlight-grid" style="margin-top:24px;">
+            <div class="spotlight-text">
+              <p class="section-lead">
+                As Co-founder and Chief Information Officer at <a href="https://wematics.com/">Wematics</a>, I'm committed to advancing the use of sky cameras for solar applications. Our next-generation sky camera pairs high-resolution cloud imagery with deep learning to give grid operators and energy providers a live, minutes-to-hours-ahead view of incoming solar power.
               </p>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+              <ul class="feature-list">
+                <li><span class="icon">→</span> Real-time cloud tracking from ground-based sky cameras</li>
+                <li><span class="icon">→</span> Deterministic and probabilistic solar irradiance forecasting</li>
+                <li><span class="icon">→</span> Built for grid operators and energy providers integrating more renewables</li>
+              </ul>
+              <div class="hero-cta">
+                <a class="btn btn-primary" href="mailto:quentin.paletta@wematics.com">Request a demo</a>
+                <a class="btn btn-ghost" href="https://wematics.com/">Visit wematics.com →</a>
+              </div>
+            </div>
 
+            <div class="spotlight-panel">
+              <p class="spotlight-panel-title">How it works</p>
+              <ol class="spotlight-steps">
+                <li>
+                  <span class="num">1</span>
+                  <div><strong>Capture</strong><span>The sky camera continuously images local cloud cover.</span></div>
+                </li>
+                <li>
+                  <span class="num">2</span>
+                  <div><strong>Predict</strong><span>AI models track cloud motion and forecast solar irradiance from seconds to hours ahead.</span></div>
+                </li>
+                <li>
+                  <span class="num">3</span>
+                  <div><strong>Integrate</strong><span>Operators use the forecasts to optimise renewable integration and cut balancing costs.</span></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
-                <p>
-                  I'm interested in computer vision, machine learning, earth observations and energy. Much of my research is about developing innovative methods using cloud cover observations for solar energy forecasting. Representative papers are <span class="highlight">highlighted</span>.
-                  Looking for help to find or conduct a project on Earth observation, climate and/or energy? Please do not hesitate to reach out!
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <!-- ============================ Research ============================ -->
+      <section id="research" class="section reveal">
+        <div class="container">
+          <p class="eyebrow">Research</p>
+          <h2>Selected publications</h2>
+          <p class="section-lead" style="margin-top:12px;">
+            Much of my research develops methods that use cloud cover observations — from sky cameras and satellites — for solar energy forecasting. A selection is below.
+          </p>
 
-      <!-- <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/img.png"><img src="images/img.png" alt="blind-date" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="paper_link">
-          <span class="papertitle">Implicit Neural Representation for Ice Sheet Surface Elevation Reconstruction to Assess Elevation Change in High-Spatiotemporal Resolution</span>
-        </a>
-        <br>
-        <a href="link_to_author">Author Name</a>,
-        <strong>Quentin Paletta</strong>,
-        <br>
-        <em>Preprint</em>, 2025
-        <br>
-        <a href="paper_link">preprint</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{naylor5447938implicit, title={Implicit Neural Representation for Ice Sheet Surface Elevation Reconstruction to Assess Elevation Change in High-Spatiotemporal Resolution}, author={Naylor, Peter and Stokholm, Andreas and Andersen, Natalia Havelund and Dionelis, Nikolaos and Paletta, Quentin and Simonsen, Sebastian Bjerregaard}, journal={Available at SSRN 5447938}}">BibTeX</a>
-        <p></p>
-        <p>
-          Description.
-        </p>
-        </td>
-      </tr> -->
+          <div class="pub-grid">
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <a href="key_questions_energy_ai.html"><img src="images/key_questions_energy_ai.png" alt="Key Questions on Energy and AI report cover" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-          <a href="key_questions_energy_ai.html">
-            <span class="papertitle">Key Questions on Energy and AI</span>
-          </a>
-          <br>
-          <em>International Energy Agency (IEA)</em>, 2026
-          <br>
-          <a href="key_questions_energy_ai.html">page</a> /
-          <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai">report</a> /
-          /
-          <a href="javascript:void(0);" data-bibtex="@report{iea_key_questions_energy_ai_2026,
+            <div class="pub-card">
+              <a class="pub-thumb-wrap" href="key_questions_energy_ai.html">
+                <img src="images/key_questions_energy_ai.png" alt="Key Questions on Energy and AI report cover" loading="lazy">
+              </a>
+              <div>
+                <span class="pub-kind">Report · 2026</span>
+                <a class="pub-title" href="key_questions_energy_ai.html">Key Questions on Energy and AI</a>
+                <p class="pub-meta">International Energy Agency (IEA)</p>
+                <p class="pub-desc">A follow-up to the IEA's landmark Energy and AI report, examining how the energy–AI nexus has evolved amid surging data centre investment.</p>
+                <div class="pub-links">
+                  <a href="key_questions_energy_ai.html">page</a>
+                  <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai">report</a>
+                  <span data-bibtex="@report{iea_key_questions_energy_ai_2026,
   title        = {Key Questions on Energy and {AI}},
   author       = {Spencer, Thomas and Singh, Siddharth and Cozzi, Laura and {D'Ambrosio}, Davide and Arsalane, Yasmine and Bragg, James and Dallard, Julie and Heo, Inhoi and Jacamon, Vincent and Kueppers, Martin and Nerincx, Brieuc and Paletta, Quentin and Ringkj{\o}b, Hans-Kristian and {O'Riordan}, Vera and Salmon, Nicholas and Schoenfisch, Max and Taniguchi, Ryota and Wanner, Brent},
   institution  = {International Energy Agency ({IEA})},
@@ -125,276 +190,71 @@
   address      = {Paris, France},
   url          = {https://www.iea.org/reports/key-questions-on-energy-and-ai},
   note         = {Licence: CC BY 4.0}
-}">BibTeX</a>
-          <p>A follow-up to the IEA's landmark Energy and AI report, examining how the energy–AI nexus has evolved amid surging data centre investment and rapid model capability advances, structured around key questions on electricity demand, grids, supply chains, and affordability.</p>
-        </td>
-      </tr>
+}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <a href="images/colombia_nze.png"><img src="images/colombia_nze.png" alt="An Energy Sector Roadmap to Net Zero Emissions in Colombia report cover" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-          <a href="colombia_nze.html">
-            <span class="papertitle">An Energy Sector Roadmap to Net Zero Emissions in Colombia</span>
-          </a>
-          <br>
-          <em>International Energy Agency (IEA)</em>, 2025
-          <br>
-          <a href="colombia_nze.html">page</a> /
-          <a href="https://www.iea.org/reports/an-energy-sector-roadmap-to-net-zero-emissions-in-colombia">report</a>
-          <p>A pathway for Colombia to achieve net zero greenhouse gas emissions by 2050.</p>
-        </td>
-      </tr>
-
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/weo_2025.png"><img src="images/weo_2025.png" alt="World Energy Outlook 2025 report cover" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://www.iea.org/reports/world-energy-outlook-2025">
-          <span class="papertitle">World Energy Outlook 2025</span>
-        </a>
-        <em>International Energy Agency (IEA)</em>, 2025
-        <br>
-        <a href="weo2025.html">page</a>
-        /
-        <a href="https://www.iea.org/reports/world-energy-outlook-2025">report</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@report{weo_2025,	title = {World Energy Outlook 2025},	url = {https://www.iea.org/reports/world-energy-outlook-2025},	institution = {International Energy Agency ({IEA})},	author = {Cozzi, Laura and Gould, Tim and Bouckaert, Stéphanie and {McGlade}, Christophe and Wanner, Brent and Spencer, Thomas and Arsalane, Yasmine and D’Ambrosio, Davide and Martinos, Alex and Petropoulos, Apostolos and Singh, Siddharth and Wetzel, Daniel and Zeniewski, Peter},	date = {2025-11-12}}">BibTeX</a>
-        <p></p>
-        <p>
-          The IEA’s flagship World Energy Outlook (WEO) is the most authoritative source of global energy analysis and projections. Updated annually to reflect the latest energy data, technology and market trends, and government policies, it explores a range of possible energy futures and their implications for energy security, access and emissions.
-        </p>
-        </td>
-      </tr>
-
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/ice_reconstruction_inr.png"><img src="images/ice_reconstruction_inr.png" alt="Ice sheet elevation reconstruction using implicit neural representations illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5447938">
-          <span class="papertitle">Implicit Neural Representation for Ice Sheet Surface Elevation Reconstruction to Assess Elevation Change in High-Spatiotemporal Resolution</span>
-        </a>
-        <br>
-        <a href="https://peterjacknaylor.github.io/about/">Peter Naylor</a>,
-        <a href="https://scholar.google.com/citations?user=x1N0P8UAAAAJ&hl=en">Andreas Stokholm</a>,
-        <a href="https://orbit.dtu.dk/en/persons/natalia-havelund-andersen">Natalia Havelund Andersen</a>,
-        <a href="https://sites.google.com/site/nikolaosdionelis">Nikolaos Dionelis</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://orbit.dtu.dk/en/persons/sebastian-bjerregaard-simonsen">Sebastian Bjerregaard Simonsen</a>,
-        <br>
-        <em>Preprint</em>, 2025
-        <br>
-        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5447938">preprint</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{naylor5447938implicit, title={Implicit Neural Representation for Ice Sheet Surface Elevation Reconstruction to Assess Elevation Change in High-Spatiotemporal Resolution}, author={Naylor, Peter and Stokholm, Andreas and Andersen, Natalia Havelund and Dionelis, Nikolaos and Paletta, Quentin and Simonsen, Sebastian Bjerregaard}, journal={Available at SSRN 5447938}}">BibTeX</a>
-        <p></p>
-        <p>
-          This study introduces a novel Implicit Neural Representation method trained on sparse satellite altimeter data (covering just 5% of the domain) to reconstruct missing ice surface elevation observations for Greenland’s Petermann Glacier, achieving an 84% performance improvement over current baselines and enabling dynamic ice sheet surface mapping over 12 years and 20,000+ km².
-        </p>
-        </td>
-      </tr>
-
-
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/asimov.jpg"><img src="images/asimov.jpg" alt="ASIMOV wildfire monitoring downscaling illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="http://dx.doi.org/10.2139/ssrn.5217972">
-          <span class="papertitle">Deep Learning-Based Downscaling of Seviri Data for High Spatial Resolution Near-Real-Time Wildfire Monitoring</span>
-        </a>
-        <br>
-        <a href="https://scholar.google.com/citations?user=HXrtkkcAAAAJ&hl=en">Maria Dekavalla</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://ieeexplore.ieee.org/author/37088825017">Chrysovalantis Tsiakos</a>,
-        <a href="https://amditis.iccs.gr/">Angelos Amditis</a>,
-        <br>
-        <em>Preprint</em>, 2025
-        <br>
-        <a href="http://dx.doi.org/10.2139/ssrn.5217972">preprint</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{dekavalla5217972deep,
- title={Deep Learning-Based Downscaling of Seviri Data for High Spatial Resolution Near-Real-Time Wildfire Monitoring},
- author={Dekavalla, Maria and Paletta, Quentin and Tsiakos, Chrysovalantis and Amditis, Angelos},
- journal={Available at SSRN 5217972}}">BibTeX</a>
-        <p></p>
-        <p>
-          The ESA-funded ASIMOV project employs multimodal deep learning to enhance SEVIRI satellite data, achieving 1 km resolution for near-real-time wildfire monitoring, comparable to LEO sensors like MODIS.
-        </p>
-        </td>
-      </tr>
-
-
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/ssi.jpg"><img src="images/ssi.jpg" alt="Sky image-based solar forecasting with multi-location data illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.1016/j.rse.2024.114431">
-          <span class="papertitle">Sky image-based solar forecasting using deep learning with heterogeneous multi-location data: Dataset fusion versus transfer learning</span>
-        </a>
-        <br>
-        <a href="https://alessandrosebastianelli.github.io/">Alessandro Sebastianelli</a>,
-        <a href="https://philab.esa.int/team/federico-serva/">Federico Serva</a>,
-        <a href="https://scholar.google.com/citations?user=kzJJbfsAAAAJ">Andrea Ceschini</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://massimopanella.site.uniroma1.it/">Massimo Panella</a>,
-        <a href="https://blesaux.github.io/">Bertrand Le Saux</a>,
-        <br>
-        <em>Remote Sensing of Environment</em>, 2024
-        <br>
-        <a href="https://doi.org/10.1016/j.rse.2024.114431">paper</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{sebastianelliMachineLearningForecast2024,
- title={Machine Learning Forecast of Surface Solar Irradiance from Meteo Satellite Data},
- author={Sebastianelli, Alessandro and Serva, Federico and Ceschini, Andrea and Paletta, Quentin and Panella, Massimo and Le Saux, Bertrand},
- journal={Remote Sensing of Environment},
- year={2024},
- volume={315},
- pages={114431},
- issn={0034-4257}
-, url={https:/doi.org/10.1016/j.rse.2024.114431},
- doi={10.1016/j.rse.2024.114431}
-}">BibTeX</a>
-        <p></p>
-        <p>
-          Day-ahead surface solar irradiance forecasting using machine learning validated with in situ measurements of the Baseline Surface Radiation Network (BSRN).
-        </p>
-        </td>
-      </tr>
-
-
-      <tr bgcolor="#ffffd0">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/thesis.png"><img src="images/thesis.png" alt="PhD thesis cover: Vision-Based Solar Forecasting with Deep Learning" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.17863/CAM.111000">
-          <span class="papertitle">Vision-Based Solar Forecasting with Deep Learning</span>
-        </a>
-        <br>
-        <strong>Quentin Paletta</strong>,
-        <br>
-        <em>Engineering Department of the University of Cambridge</em>, 2024
-        <br>
-        <a href="https://doi.org/10.17863/CAM.111000">manuscript</a>
-        /
-          <a href="javascript:void(0);" data-bibtex="@phdthesis{palettathesis2023,
+            <div class="pub-card">
+              <a class="pub-thumb-wrap" href="https://doi.org/10.17863/CAM.111000">
+                <img src="images/thesis.png" alt="PhD thesis cover: Vision-Based Solar Forecasting with Deep Learning" loading="lazy">
+              </a>
+              <div>
+                <span class="pub-kind">Thesis · 2024</span>
+                <a class="pub-title" href="https://doi.org/10.17863/CAM.111000">Vision-Based Solar Forecasting with Deep Learning</a>
+                <p class="pub-meta">University of Cambridge</p>
+                <p class="pub-desc">My PhD thesis — the technical foundation Wematics is now built on.</p>
+                <div class="pub-links">
+                  <a href="https://doi.org/10.17863/CAM.111000">manuscript</a>
+                  <span data-bibtex="@phdthesis{palettathesis2023,
  title={Vision-Based Solar Forecasting with Deep Learning},
  author={Paletta, Quentin},
  year={2023},
  url={https:/www.repository.cam.ac.uk/handle/1810/372014},
  doi={10.17863/CAM.111000}
-}">BibTeX</a>
-        <p></p>
-        <p>
-          My PhD thesis!
-        </p>
-        </td>
-      </tr>
+}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-      <tr class="video-hover" bgcolor="#ffffd0">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/skyimagenet.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/skyimagenet.jpg" width="160" alt="SolarBench (SkyImageNet) sky image dataset preview video">
-          </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://www.climatechange.ai/papers/iclr2024/69">
-            <span class="papertitle">SolarBench (ex-SkyImageNet): Towards a large-scale sky image dataset for solar power forecasting.</span>
-          </a>
-          <br>
-          <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-          <strong>Quentin Paletta</strong>,
-          <a href="https://sherriewang.github.io/">Sherrie Wang</a>,
-          <br>
-          <em>Tackling Climate Change with Machine Learning workshop (ICLR)</em>, 2024
-          <br>
-          <a href="https://www.climatechange.ai/papers/iclr2024/69">paper</a>
-          /
-          <a href="https://github.com/SkyImageNet/skyimagenet">project</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@inproceedings{nieSkyImageNetLargescaleSky2024,
+            <div class="pub-card">
+              <div class="pub-thumb-wrap video-hover">
+                <a href="https://www.climatechange.ai/papers/iclr2024/69">
+                  <img src="images/skyimagenet.jpg" alt="SolarBench (SkyImageNet) sky image dataset preview" loading="lazy">
+                </a>
+                <video muted loop preload="none" playsinline><source src="images/skyimagenet.mp4" type="video/mp4"></video>
+              </div>
+              <div>
+                <span class="pub-kind">Paper · 2024</span>
+                <a class="pub-title" href="https://www.climatechange.ai/papers/iclr2024/69">SolarBench (ex-SkyImageNet): Towards a large-scale sky image dataset for solar power forecasting</a>
+                <p class="pub-meta">Tackling Climate Change with ML workshop (ICLR)</p>
+                <p class="pub-desc">A multilocation satellite and sky image dataset for solar forecasting and atmospheric sciences.</p>
+                <div class="pub-links">
+                  <a href="https://www.climatechange.ai/papers/iclr2024/69">paper</a>
+                  <a href="https://github.com/SkyImageNet/skyimagenet">project</a>
+                  <span data-bibtex="@inproceedings{nieSkyImageNetLargescaleSky2024,
  title = {{{SolarBench}}: {{Towards}} a Large-Scale Sky Image Dataset for Solar Power Forecasting},
  author = {Nie, Yuhao and Paletta, Quentin and Wang, Sherrie},
  booktitle = {Tackling Climate Change with Machine Learning workshop at the International Conference on Learning Representations (ICLR)},
  year = {2024},
  url={https:/www.climatechange.ai/papers/iclr2024/69},
- HAL_ID = {hal-04596740}}">BibTeX</a>
-          <p></p>
-          <p>
-          A multilocation satellite and sky image dataset for solar forecasting and atmospheric sciences.
-          </p>
-        </td>
-      </tr>
+ HAL_ID = {hal-04596740}}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/transferlearning.jpg"><img src="images/transferlearning.jpg" alt="Physics-informed transfer learning for solar forecasting illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.1016/j.apenergy.2024.123467">
-          <span class="papertitle">Sky image-based solar forecasting using deep learning with heterogeneous multi-location data: Dataset fusion versus transfer learning</span>
-        </a>
-        <br>
-        <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://scholar.google.com/citations?user=p2IqXSEAAAAJ">Andea scott</a>,
-        <a href="https://scholar.google.pl/citations?user=k3ixIT8AAAAJ&hl=pl">Luis Martin Pomares</a>,
-        <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-        <a href="https://scholar.google.com/citations?user=EUaSHDYAAAAJ">Sgouris Sgouridis</a>,
-        <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-        <a href="https://profiles.stanford.edu/adam-brandt">Adam Brandt</a>,
-        <br>
-        <em>Applied Energy</em>, 2024
-        <br>
-        <a href="https://doi.org/10.1016/j.apenergy.2024.123467">paper</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{nieSkyImagebasedSolar2024,
- title={Sky Image-Based Solar Forecasting Using Deep Learning with Heterogeneous Multi-Location Data: {{Dataset}} Fusion {\emph{versus}} Transfer Learning},
- author={Nie, Yuhao and Paletta, Quentin and Scott, Andea and Pomares, Luis Martin and Arbod, Guillaume and Sgouridis, Sgouris and Lasenby, Joan and Brandt, Adam},
- journal={Applied Energy},
- year={2024},
- volume={369},
- pages={123467},
- url={https:/doi.org/10.1016/j.apenergy.2024.123467},
- issn={0306-2619}
-, doi={10.1016/j.apenergy.2024.123467}
-}">BibTeX</a>
-        <p></p>
-        <p>
-          Comparative study between local training, global training, and transfer learning for solar nowcasting based on sky images.
-        </p>
-        </td>
-      </tr>
-
-
-      <tr bgcolor="#ffffd0">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/few-shot_learning_illustration.jpg"><img src="images/few-shot_learning_illustration.jpg" alt="Few-shot learning for cross-site solar forecasting illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.1016/j.enconman.2024.118398">
-          <span class="papertitle">Improving cross-site generalisability of vision-based solar forecasting models with physics-informed transfer learning</span>
-        </a>
-        <br>
-        <strong>Quentin Paletta</strong>,
-        <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-        <a href="https://scholar.google.co.uk/citations?user=s7I9oVMAAAAJ&hl=fr&oi=ao">Yves-Marie Saint-Drenan</a>,
-        <a href="https://blesaux.github.io/">Bertrand Le Saux</a>,
-        <br>
-        <em>Energy Conversion and Management</em>, 2024
-        <br>
-        <a href="https://doi.org/10.1016/j.enconman.2024.118398">paper</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{palettaImprovingCrosssiteGeneralisability2024,
+            <div class="pub-card">
+              <a class="pub-thumb-wrap" href="https://doi.org/10.1016/j.enconman.2024.118398">
+                <img src="images/few-shot_learning_illustration.jpg" alt="Few-shot learning for cross-site solar forecasting illustration" loading="lazy">
+              </a>
+              <div>
+                <span class="pub-kind">Paper · 2024</span>
+                <a class="pub-title" href="https://doi.org/10.1016/j.enconman.2024.118398">Improving cross-site generalisability of vision-based solar forecasting models with physics-informed transfer learning</a>
+                <p class="pub-meta">Energy Conversion and Management</p>
+                <p class="pub-desc">Zero-shot and few-shot learning tasks based on a model pre-trained at another location.</p>
+                <div class="pub-links">
+                  <a href="https://doi.org/10.1016/j.enconman.2024.118398">paper</a>
+                  <span data-bibtex="@article{palettaImprovingCrosssiteGeneralisability2024,
  title={Improving Cross-Site Generalisability of Vision-Based Solar Forecasting Models with Physics-Informed Transfer Learning},
  author={Paletta, Quentin and Nie, Yuhao and {Saint-Drenan}, Yves-Marie and Le Saux, Bertrand},
  journal={Energy Conversion and Management},
@@ -404,114 +264,23 @@
  url={https:/doi.org/10.1016/j.enconman.2024.118398},
  issn={0196-8904}
 , doi={10.1016/j.enconman.2024.118398}
-}">BibTeX</a>
-        <p></p>
-        <p>
-        Forecasting solar energy accurately is good, generalising beyond the location where the model was trained is even better! Here, we explore diverse zero-shot and few-shot learning tasks based on a model pre-trained at another location.
-        </p>
-        </td>
-        </tr>
-            
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/skygpt.jpg"><img src="images/skygpt.jpg" alt="SkyGPT synthetic sky image generation illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.1016/j.adapen.2024.100172">
-        <span class="papertitle">SkyGPT: Probabilistic Ultra-short-term Solar Forecasting Using Synthetic Sky Images from Physics-constrained VideoGPT</span>
-        </a>
-        <br>
-        <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-        <a href="https://zelikman.me/">Eric Zelikman</a>,
-        <a href="https://scholar.google.com/citations?user=p2IqXSEAAAAJ">Andea scott</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://profiles.stanford.edu/adam-brandt">Adam Brandt</a>,
-        <br>
-        <em>Advances in Applied Energy</em>, 2024
-        <br>
-        <a href="https://doi.org/10.1016/j.adapen.2024.100172">paper</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{nieSkyGPTProbabilisticUltrashortterm2024,
- title={{{SkyGPT}}: {{Probabilistic Ultra-short-term Solar Forecasting Using Synthetic Sky Images}} from {{Physics-constrained VideoGPT}}},
- author={Nie, Yuhao and Zelikman, Eric and Scott, Andea and Paletta, Quentin and Brandt, Adam},
- journal={Advances in Applied Energy},
- year={2024},
- pages={100172},
- url={https:/doi.org/10.1016/j.adapen.2024.100172},
- issn={2666-7924}
-, doi={10.1016/j.adapen.2024.100172}
-}">BibTeX</a>
-        <p></p>
-        <p>
-          We introduce SkyGPT, a physics-informed stochastic video prediction model that is able to generate multiple possible future images of the sky with diverse cloud motion patterns, by using past sky image sequences as input.
-        </p>
-        </td>
-        </tr>
-            
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-        <a href="images/opendatasets.png"><img src="images/opendatasets.png" alt="Open-source sky image datasets survey illustration" width="160" height="160"></a>
-        </td>
-        <td width="75%" valign="middle">
-        <a href="https://doi.org/10.1016/j.rser.2023.113977">
-          <span class="papertitle">Open-source ground-based sky image datasets for very short-term solar forecasting, cloud analysis and modeling: A comprehensive survey</span>
-        </a>
-        <br>
-        <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-        <a href="https://www.linkedin.com/in/xiatong-li-223a781a5/">Xiatong Li</a>,
-        <strong>Quentin Paletta</strong>,
-        <a href="https://maxaragon.com/">Max Aragon</a>,
-        <a href="https://scholar.google.com/citations?user=p2IqXSEAAAAJ">Andea scott</a>,
-        <a href="https://profiles.stanford.edu/adam-brandt">Adam Brandt</a>,
-        <br>
-        <em>Renewable and Sustainable Energy Reviews</em>, 2024
-        <br>
-        <a href="https://doi.org/10.1016/j.rser.2023.113977">paper</a>
-        /
-        <a href="javascript:void(0);" data-bibtex="@article{nieOpensourceSkyImage2024,
- title={Open-Source Sky Image Datasets for Solar Forecasting with Deep Learning: {{A}} Comprehensive Survey},
- author={Nie, Yuhao and Li, Xiatong and Paletta, Quentin and Aragon, Max and Scott, Andea and Brandt, Adam},
- journal={Renewable and Sustainable Energy Reviews},
- year={2024},
- volume={189},
- pages={113977},
- url={https:/doi.org/10.1016/j.rser.2023.113977},
- issn={1364-0321}
-, doi={10.1016/j.rser.2023.113977}
-}">BibTeX</a>
-        <p></p>
-        <p>
-          Comprehensive survey of 72 open-source ground-based sky image datasets for very short-term solar forecasting applications.
-        </p>
-        </td>
-      </tr>
+}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-
-
-      <tr bgcolor="#ffffd0">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-      <a href="images/review_paper_illustration.jpg"><img src="images/review_paper_illustration.jpg" alt="Solar forecasting computer vision review illustration" width="160" height="160"></a>
-      </td>
-      <td width="75%" valign="middle">
-      <a href="https://doi.org/10.1016/j.adapen.2023.100150">
-        <span class="papertitle">Advances in Solar Forecasting: Computer Vision with Deep Learning</span>
-      </a>
-      <br>
-      <strong>Quentin Paletta</strong>,
-      <a href="https://www.cnsi.ucsb.edu/people/researchers/guillermo-terren-serrano">Guillermo Terrén-Serrano</a>,
-      <a href="https://yuhao-nie.github.io/">Yuhao Nie</a>,
-      <a href="https://scholar.google.com/citations?user=2-JbJ1EAAAAJ">Binghui Li</a>,
-      <a href="https://www.jacobbieker.com/">Jacob Bieker</a>,
-      <a href="https://scholar.google.com/citations?user=XYg6LJEAAAAJ&hl=en">Wenqi Zhang</a>,
-      <a href="https://scholar.google.co.uk/citations?user=WSZ-luEAAAAJ&hl=fr&oi=ao">Laurent Dubus</a>,
-      <a href="https://soumyabrata.dev/">Soumyabrata Dev</a>,
-      <a href="https://fengcong1992.github.io/">Cong Feng</a>,
-      <br>
-      <em>Advances in Applied Energy</em>, 2023
-      <br>
-      <a href="https://doi.org/10.1016/j.adapen.2023.100150">paper</a>
-      /
-      <a href="javascript:void(0);" data-bibtex="@article{palettaAdvancesSolarForecasting2023,
+            <div class="pub-card">
+              <a class="pub-thumb-wrap" href="https://doi.org/10.1016/j.adapen.2023.100150">
+                <img src="images/review_paper_illustration.jpg" alt="Solar forecasting computer vision review illustration" loading="lazy">
+              </a>
+              <div>
+                <span class="pub-kind">Paper · 2023</span>
+                <a class="pub-title" href="https://doi.org/10.1016/j.adapen.2023.100150">Advances in Solar Forecasting: Computer Vision with Deep Learning</a>
+                <p class="pub-meta">Advances in Applied Energy</p>
+                <p class="pub-desc">Literature review on computer vision-based solar forecasting with deep learning applied to sky cameras and meteorological satellites.</p>
+                <div class="pub-links">
+                  <a href="https://doi.org/10.1016/j.adapen.2023.100150">paper</a>
+                  <span data-bibtex="@article{palettaAdvancesSolarForecasting2023,
  title={Advances in Solar Forecasting: {{Computer}} Vision with Deep Learning},
  author={Paletta, Quentin and {Terr{'e}n-Serrano}, Guillermo and Nie, Yuhao and Li, Binghui and Bieker, Jacob and Zhang, Wenqi and Dubus, Laurent and Dev, Soumyabrata and Feng, Cong},
  journal={Advances in Applied Energy},
@@ -521,38 +290,26 @@
  url={https:/doi.org/10.1016/j.adapen.2023.100150},
  issn={2666-7924}
 , doi={10.1016/j.adapen.2023.100150}
-}">BibTeX</a>
-      <p></p>
-      <p>
-      Literature review on the field of computer vision-based solar forecasting with a particular focus at the application of deep learning to process cloud cover observations collected by sky cameras or meteorological satellites.
-      </p>
-      </td>
-      </tr>
+}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-      <tr class="video-hover" bgcolor="#ffffd0">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/omnivision.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/omnivision.jpg" width="160" alt="Omnivision forecasting combining satellite and sky images preview video">
-          </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://doi.org/10.1016/j.apenergy.2023.120818">
-            <span class="papertitle">Omnivision forecasting: Combining satellite and sky images for improved deterministic and probabilistic intra-hour solar energy predictions</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>Applied Energy</em>, 2023
-          <br>
-          <a href="https://doi.org/10.1016/j.apenergy.2023.120818">paper</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@article{palettaOmnivisionForecastingCombining2023,
+            <div class="pub-card">
+              <div class="pub-thumb-wrap video-hover">
+                <a href="https://doi.org/10.1016/j.apenergy.2023.120818">
+                  <img src="images/omnivision.jpg" alt="Omnivision forecasting combining satellite and sky images preview" loading="lazy">
+                </a>
+                <video muted loop preload="none" playsinline><source src="images/omnivision.mp4" type="video/mp4"></video>
+              </div>
+              <div>
+                <span class="pub-kind">Paper · 2023</span>
+                <a class="pub-title" href="https://doi.org/10.1016/j.apenergy.2023.120818">Omnivision forecasting: Combining satellite and sky images for improved solar energy predictions</a>
+                <p class="pub-meta">Applied Energy</p>
+                <p class="pub-desc">Combining sky images and satellite observations into a single ML framework for intra-hour solar forecasting.</p>
+                <div class="pub-links">
+                  <a href="https://doi.org/10.1016/j.apenergy.2023.120818">paper</a>
+                  <span data-bibtex="@article{palettaOmnivisionForecastingCombining2023,
  title={Omnivision Forecasting: {{Combining}} Satellite and Sky Images for Improved Deterministic and Probabilistic Intra-Hour Solar Energy Predictions},
  author={Paletta, Quentin and Arbod, Guillaume and Lasenby, Joan},
  journal={Applied Energy},
@@ -562,232 +319,47 @@
  url={https:/doi.org/10.1016/j.apenergy.2023.120818},
  issn={0306-2619}
 , doi={10.1016/j.apenergy.2023.120818}
-}">BibTeX</a>
-          <p></p>
-          <p>
-          Combining sky images and satellite observations into a single machine learning framework for intra-hour solar forecasting.
-          </p>
-        </td>
-      </tr>
+}">bibtex</span>
+                </div>
+              </div>
+            </div>
 
-
-      <tr class="video-hover">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/flow.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/flow.jpg" width="160" alt="Cloud flow centring in sky and satellite images preview video">
           </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://userarea.eupvsec.org/proceedings/WCPEC-8/4BV.4.31/">
-            <span class="papertitle">Cloud Flow Centring in Sky and Satellite Images for Deep Solar Forecasting</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>8th World Conference on Photovoltaic Energy Conversion</em>, 2022
-          <br>
-          <a href="https://userarea.eupvsec.org/proceedings/WCPEC-8/4BV.4.31/">paper</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@article{palettaCloudFlowCentring2022,
- title={Cloud {{Flow Centring}} in {{Sky}} and {{Satellite Images}} for {{Deep Solar Forecasting}}},
- author={Paletta, Quentin and Arbod, Guillaume and Lasenby, Joan},
- journal={8th World Conference on Photovoltaic Energy Conversion},
- year={2022},
- url={https:/doi.org/10.4229/WCPEC-82022-4BV.4.31}, doi={10.4229/WCPEC-82022-4BV.4.31}
-}">BibTeX</a>
-          <p></p>
-          <p>
-            Processing method for cloud cover videos to consistently centre the polar representation on the incoming flow of clouds using an optical flow algorithm.
-          </p>
-        </td>
-      </tr>
 
-      <tr class="video-hover" bgcolor="#ffffd0">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/spin.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/spin.jpg" width="160" alt="SPIN polar invariance for irradiance forecasting preview video">
+          <a class="view-all" href="publications.html">View all 19 publications &amp; reports →</a>
+        </div>
+      </section>
+
+      <!-- ============================ Contact ============================ -->
+      <section id="contact" class="section community-section reveal">
+        <div class="container">
+          <div>
+            <p class="eyebrow">Community</p>
+            <h2>Let's talk solar energy meteorology</h2>
+            <p class="section-lead" style="margin-top:14px;">
+              Looking for help to find or conduct a project on Earth observation, climate and/or energy — or just working in solar energy meteorology? I run a Slack community of 130+ researchers and engineers from around the world. Don't hesitate to reach out.
+            </p>
           </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://openaccess.thecvf.com/content/CVPR2022W/OmniCV/html/Paletta_SPIN_Simplifying_Polar_Invariance_for_Neural_Networks_Application_to_Vision-Based_CVPRW_2022_paper.html">
-            <span class="papertitle">SPIN: Simplifying Polar Invariance for Neural networks Application to vision-based irradiance forecasting</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://anthonyhu.github.io/research/">Anthony Hu</a>,
-          <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-          <a href="https://scholar.google.com.tw/citations?user=l0tNZQcAAAAJ&hl=en">Philippe Blanc</a>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>Conference on Computer Vision and Pattern Recognition (CVPR) Workshop</em>, 2022
-          <br>
-          <a href="https://openaccess.thecvf.com/content/CVPR2022W/OmniCV/html/Paletta_SPIN_Simplifying_Polar_Invariance_for_Neural_Networks_Application_to_Vision-Based_CVPRW_2022_paper.html">paper</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@inproceedings{palettaSPINSimplifyingPolar2022,
- title={{{SPIN}}: {{Simplifying Polar Invariance}} for {{Neural Networks Application}} to {{Vision-Based Irradiance Forecasting}}},
- author={Paletta, Quentin and Hu, Anthony and Arbod, Guillaume and Blanc, Philippe and Lasenby, Joan},
- booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
- year={2022},
- pages={5182--5191},
- url={https://openaccess.thecvf.com/content/CVPR2022W/OmniCV/html/Paletta_SPIN_Simplifying_Polar_Invariance_for_Neural_Networks_Application_to_Vision-Based_CVPRW_2022_paper.html},
- doi={10.48550/arXiv.2111.14507}
-}">BibTeX</a>
-          <p></p>
-          <p>
-            Comparative study between various data augmentation and scene presentation methods including the use of polar coordinates. Application to solar forecasting from sky images and satellite observations.
-          </p>
-        </td>
-      </tr>
-
-      <tr class="video-hover">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/eclipse.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/eclipse.jpg" width="160" alt="ECLIPSE cloud-induced perturbation forecasting preview video">
+          <div class="contact-links">
+            <a href="mailto:quentin.paletta@wematics.com"><span class="label">→</span>Email</a>
+            <a href="data/QuentinPaletta-CV.pdf"><span class="label">→</span>CV</a>
+            <a href="https://www.linkedin.com/in/quentin-paletta-3855b412b"><span class="label">→</span>LinkedIn</a>
+            <a href="https://scholar.google.co.uk/citations?user=QlnhDvEAAAAJ&hl=fr&oi=ao"><span class="label">→</span>Google Scholar</a>
+            <a href="https://www.researchgate.net/profile/Quentin-Paletta"><span class="label">→</span>ResearchGate</a>
+            <a href="https://github.com/quentinpaletta"><span class="label">→</span>GitHub</a>
           </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://doi.org/10.1016/j.apenergy.2022.119924">
-            <span class="papertitle">ECLIPSE: Envisioning CLoud Induced Perturbations in Solar Energy</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://anthonyhu.github.io/research/">Anthony Hu</a>,
-          <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>Applied Energy</em>, 2022
-          <br>
-          <a href="https://doi.org/10.1016/j.apenergy.2022.119924">paper</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@article{palettaECLIPSEEnvisioningCLoud2022,
- title={{{{ECLIPSE}}: {{Envisioning CLoud Induced Perturbations}} in {{Solar Energy}}}},
- author={Paletta, Quentin and Hu, Anthony and Arbod, Guillaume and Lasenby, Joan},
- journal={Applied Energy},
- year={2022},
- volume={326},
- pages={119924},
- url={https:/doi.org/10.1016/j.apenergy.2022.119924},
- issn={0306-2619}
-, doi={10.1016/j.apenergy.2022.119924}
-}">BibTeX</a>
-          <p></p>
-          <p>
-            Novel deep learning architecture for solar irradiance and sky image prediction.
-          </p>
-        </td>
-      </tr>
+        </div>
+      </section>
 
-      <tr class="video-hover">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/benchmark.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/benchmark.jpg" width="160" alt="Benchmarking deep learning irradiance forecasting models preview video">
-          </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://doi.org/10.1016/j.solener.2021.05.056">
-            <span class="papertitle">Benchmarking of Deep Learning Irradiance Forecasting Models from Sky Images - An in-depth Analysis</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://www.linkedin.com/in/guillaume-arbod-2b606b44/?originalSubdomain=eng">Guillaume Arbod</a>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>Solar Energy</em>, 2021
-          <br>
-          <a href="https://doi.org/10.1016/j.solener.2021.05.056">paper</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@article{palettaBenchmarkingDeepLearning2021,
- title={Benchmarking of Deep Learning Irradiance Forecasting Models from Sky Images -- {{An}} in-Depth Analysis},
- author={Paletta, Quentin and Arbod, Guillaume and Lasenby, Joan},
- journal={Solar Energy},
- year={2021},
- volume={224},
- pages={855--867},
- url={https:/doi.org/10.1016/j.solener.2021.05.056},
- issn={0038-092X}
-, doi={10.1016/j.solener.2021.05.056}
-}">BibTeX</a>
-          <p></p>
-          <p>
-            Benchmarking of standard deep learning models for solar power nowcasting using sky images.
-          </p>
-        </td>
-      </tr>
+    </main>
 
-      <tr class="video-hover">
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two"><video width="100%" height="100%" muted loop preload="none" playsinline>
-            <source src="images/tracker.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src="images/tracker.jpg" width="160" alt="Temporally consistent sun tracking algorithm preview video">
-          </div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <a href="https://s3.us-east-1.amazonaws.com/climate-change-ai/papers/neurips2020/8/paper.pdf">
-            <span class="papertitle">A Temporally Consistent Image-based Sun Tracking Algorithm for Solar Energy Forecasting Applications</span>
-          </a>
-          <br>
-          <strong>Quentin Paletta</strong>,
-          <a href="https://www-sigproc.eng.cam.ac.uk/Main/JL">Joan Lasenby</a>,
-          <br>
-          <em>NeurIPS 2020 - Tackling Climate Change with Machine Learning workshop</em>, 2020
-          <br>
-          <a href="https://arxiv.org/abs/2012.01059">project page</a>
-          /
-          <a href="https://s3.us-east-1.amazonaws.com/climate-change-ai/papers/neurips2020/8/paper.pdf">paper</a>
-          /
-          <a href="https://s3.us-east-1.amazonaws.com/climate-change-ai/papers/neurips2020/8/slides.pdf">slides</a>
-          /
-          <a href="javascript:void(0);" data-bibtex="@article{palettaTemporallyConsistentImagebased2020,
- title={A Temporally Consistent Image-based Sun Tracking Algorithm for Solar Energy Forecasting Applications},
- author={Paletta, Quentin and Lasenby, Joan},
- booktitle={NeurIPS 2020 Workshop on Tackling Climate Change with Machine Learning},
- year={2020},
- volume={vol},
- pages={pages},
- url={https:/www.climatechange.ai/papers/neurips2020/8}, doi={10.48550/arXiv.2012.01059}
-}">BibTeX</a>
-          <p></p>
-          <p>
-            Sun tracking algorithm based on sky images only.
-          </p>
-        </td>
-      </tr>
+    <footer class="site-footer">
+      <div class="container">
+        <span>© 2026 Quentin Paletta</span>
+        <span><a href="publications.html">All publications</a> · design adapted from <a href="https://jonbarron.info/">Jon Barron</a></span>
+      </div>
+    </footer>
 
-    </tbody></table>
-    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr>
-        <td style="padding:0px">
-          <br>
-          <p style="text-align:right;font-size:small;">
-            Design and source code from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website</a>.
-          </p>
-        </td>
-      </tr>
-    </tbody></table>
-  </td>
-</tr>
-</table>
-<script src="main.js"></script>
-</body>
+    <script src="main.js"></script>
+  </body>
 </html>
